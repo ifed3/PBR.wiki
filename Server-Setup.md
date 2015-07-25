@@ -96,4 +96,6 @@ ln -s profiles/bicycle.lua profile.lua
 ### Prepare
 ./build/osrm-prepare ~/osm-extracts/chicago_illinois.osrm
 
-### Run routing engine
+### Run routing engine in screen session
+screen -S server
+./build/osrm-routed ~/osm-extracts/chicago_illinois.osrm
