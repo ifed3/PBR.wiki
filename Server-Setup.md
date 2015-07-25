@@ -41,3 +41,13 @@ cmake ..
 make
 
 sudo make install
+
+### Install OSMPBF
+
+git clone https://github.com/scrosby/OSM-binary.git
+
+cd OSM-binary
+
+cmake .
+
+sudo make install
