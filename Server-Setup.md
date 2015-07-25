@@ -1,5 +1,3 @@
-Work in Progress
-
 Here are the steps to set up the server:
 
 ### Install git
