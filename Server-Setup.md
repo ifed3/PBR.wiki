@@ -92,3 +92,8 @@ ln -s profiles/bicycle.lua profile.lua
 ### Extract
 
 ./build/osrm-extract ~/osm-extracts/chicago_illinois.osm.pbf
+
+### Prepare
+./build/osrm-prepare ~/osm-extracts/chicago_illinois.osrm
+
+### Run routing engine
