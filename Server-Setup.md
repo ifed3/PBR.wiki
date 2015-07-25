@@ -40,11 +40,9 @@ mkdir build
 
 cd build
 
-cmake ..
+cmake -DBUILD_STATIC_LIBS=ON ..
 
 make
-
-sudo make install
 
 ### Install OSMPBF
 
@@ -70,4 +68,4 @@ mkdir build
 
 cd build
 
-cmake -DSTXXL_LIBRARY=/home/ec2-user/stxxl/lib/libstxxl.symbols ..
+cmake -DSTXXL_LIBRARY=/home/ec2-user/stxxl/build/lib/libstxxl_debug.a -DSTXXL_INCLUDE_DIR=/home/ec2-user/stxxl/build/include ..
