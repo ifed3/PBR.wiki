@@ -58,7 +58,7 @@ cmake .
 
 sudo make install
 
-### Install osrm-backend
+### Install OSRM (finally!)
 
 cd
 
