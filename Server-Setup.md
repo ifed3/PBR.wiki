@@ -9,11 +9,17 @@ sudo yum install git
 - Build luabind (dependency for OSRM, not in repos for Amazon Linux)
 
 git clone https://github.com/DennisOSRM/luabind.git
+
 cd luabind
+
 mkdir build
+
 cd build
+
 cmake ..
+
 cd ~/luabind/build
+
 sudo make install
 
 - Build (taken from https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM). All of the non-luabind dependencies are in the yum repos, so I installed from according to the doc. I just kind of installed everything that was there on the doc, here's a full list:
