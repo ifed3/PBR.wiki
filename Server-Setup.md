@@ -80,3 +80,15 @@ mkdir osm-extracts
 cd osm-extracts
 
 wget https://s3.amazonaws.com/metro-extracts.mapzen.com/chicago_illinois.osm.pbf
+
+### Replace Car profile with default bike profile
+
+cd ~/osrm-backend
+
+rm profile.lua
+
+ln -s profiles/bicycle.lua profile.lua
+
+### Extract
+
+./build/osrm-extract ~/osm-extracts/chicago_illinois.osm.pbf
