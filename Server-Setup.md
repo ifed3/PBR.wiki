@@ -69,3 +69,14 @@ mkdir build
 cd build
 
 cmake -DSTXXL_LIBRARY=/home/ec2-user/stxxl/build/lib/libstxxl_debug.a -DSTXXL_INCLUDE_DIR=/home/ec2-user/stxxl/build/include ..
+
+
+### Download OSM Extract
+
+cd
+
+mkdir osm-extracts
+
+cd osm-extracts
+
+wget https://s3.amazonaws.com/metro-extracts.mapzen.com/chicago_illinois.osm.pbf
