@@ -12,6 +12,8 @@ sudo yum install gcc-c++ cmake libxml2-devel stxxl-devel boost-devel boost-regex
 
 ### Build luabind (dependency for OSRM, not in repos for Amazon Linux)
 
+cd
+
 git clone https://github.com/DennisOSRM/luabind.git
 
 cd luabind
@@ -27,6 +29,8 @@ cd ~/luabind/build
 sudo make install
 
 ### Install STXXL
+
+cd
 
 git clone https://github.com/stxxl/stxxl.git
 
@@ -44,6 +48,8 @@ sudo make install
 
 ### Install OSMPBF
 
+cd
+
 git clone https://github.com/scrosby/OSM-binary.git
 
 cd OSM-binary
@@ -51,3 +57,17 @@ cd OSM-binary
 cmake .
 
 sudo make install
+
+### Install osrm-backend
+
+cd
+
+git clone https://github.com/Project-OSRM/osrm-backend.git
+
+cd osrm-backend
+
+mkdir build
+
+cd build
+
+cmake -DSTXXL_LIBRARY=/home/ec2-user/stxxl/lib/libstxxl.symbols ..
