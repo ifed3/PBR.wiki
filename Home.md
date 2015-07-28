@@ -24,7 +24,8 @@ For general installation, try the following:
 
 ##Profiles
 * Default bicycle profile (called .lua files)
-* Default pedestrian profile  
+* Default pedestrian profile   
+
 ###Avoidances and Preferences
 * Heavy bus routes via CTA ridership data; actually, if the bus's average speed matches the bicyclist (because then it would mean that the bicyclist and the bus are tracking each other)
 * Construction areas via Public Way Closures and rough grooved areas
