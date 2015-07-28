@@ -7,7 +7,7 @@
 * Allow end users to create a custom routing profile
 
 ##Installing OSRM
-+ Check out the installation guide specific to this project
++ Check out the installation [[guide|Server-Setup]] specific to this project
 
 For general installation, try the following:
 * [Introduction to OSRM](http://laurenbudorick.com/presentations/sotmus-cycling/) by Lauren Budorick
