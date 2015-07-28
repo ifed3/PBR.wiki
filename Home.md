@@ -23,7 +23,7 @@ For general installation, try the following:
 ***
 
 ##Profiles
-* Default bicycle profile (called .lua files)
+* [[Default bicycle profile|blob/master/osrm-profiles/bicycle.lua]] (called .lua files)
 * Default pedestrian profile   
 
 ###Avoidances and Preferences
