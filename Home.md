@@ -10,9 +10,9 @@
 + Check out the installation [[guide|Server-Setup]] specific to this project
 
 For general installation, try the following:
-* [Introduction to OSRM](http://laurenbudorick.com/presentations/sotmus-cycling/) by Lauren Budorick
-* DigitalOcean tutorial to install on Ubuntu
-* Installing on Heroku
+* [Introduction to OSRM](http://laurenbudorick.com/presentations/sotmus-cycling/) by [Lauren Budorick](https://github.com/lbud/presentations/tree/gh-pages/sotmus-cycling)
+* [DigitalOcean tutorial to install on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-osrm-server-on-ubuntu-14-04)
+* [Installing on Heroku](http://stackoverflow.com/questions/27915180/setting-up-osrm-open-source-routing-machine-on-heroku)
 * Save Chicago OpenStreetMap planet extract 
 * Show encoded polylines on Leaflet
 
@@ -23,7 +23,7 @@ For general installation, try the following:
 ***
 
 ##Profiles
-* [Default bicycle profile](https://github.com/ifed3/PBR/blob/master/osrm-profiles/bicycle.lua)(called .lua files)
+* [Default bicycle profile](https://github.com/ifed3/PBR/blob/master/osrm-profiles/bicycle.lua) (called .lua files)
 * Default pedestrian profile   
 
 ###Avoidances and Preferences
