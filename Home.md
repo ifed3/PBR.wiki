@@ -13,8 +13,8 @@ For general installation, try the following:
 * [Introduction to OSRM](http://laurenbudorick.com/presentations/sotmus-cycling/) by [Lauren Budorick](https://github.com/lbud/presentations/tree/gh-pages/sotmus-cycling)
 * [DigitalOcean tutorial to install on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-osrm-server-on-ubuntu-14-04)
 * [Installing on Heroku](http://stackoverflow.com/questions/27915180/setting-up-osrm-open-source-routing-machine-on-heroku)
-* Save Chicago OpenStreetMap planet extract 
-* Show encoded polylines on Leaflet
+* Save Chicago OpenStreetMap planet [extract ](https://s3.amazonaws.com/metro-extracts.mapzen.com/chicago_illinois.osm.pbf)
+* Show encoded [polylines on Leaflet](https://github.com/jieter/Leaflet.encoded)
 
 ##Resources
 * Alternative programs to OSRM
@@ -24,7 +24,7 @@ For general installation, try the following:
 
 ##Profiles
 * [Default bicycle profile](https://github.com/ifed3/PBR/blob/master/osrm-profiles/bicycle.lua) (called .lua files)
-* Default pedestrian profile   
+* [Default pedestrian profile](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/foot.lua)
 
 ###Avoidances and Preferences
 * Heavy bus routes via CTA ridership data; actually, if the bus's average speed matches the bicyclist (because then it would mean that the bicyclist and the bus are tracking each other)
@@ -35,7 +35,7 @@ For general installation, try the following:
 * Traffic signals are better than stops where "cross traffic does not stop"
 * Tree cover to find shaded routes
 * Prefer park paths
-* Avoiding certain land uses (industrial) - there's a blog post or tutorial about this
+* [Avoiding certain land uses](https://github.com/Project-OSRM/osrm-backend/blob/master/profiles/examples/postgis.lua) (industrial) - there's a blog post or tutorial about this
 * "Scenic" flag, to bike along rivers, lakes
 * Lane width
 * Cool shopping areas
